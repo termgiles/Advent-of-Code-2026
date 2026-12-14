@@ -24,10 +24,10 @@ while i < (program_length -1):
 print(total_distance)
 
 # part 2
-
-# Assumes all colours are present in the program.
 # Then it costs 6 per move, except for the transitions, which are 5 at worst.
 
 total_moves = program_length * 6 - 5
 print(total_moves)
+
+print(set(program))
 

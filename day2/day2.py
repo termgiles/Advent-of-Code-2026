@@ -28,6 +28,3 @@ print(total_distance)
 
 total_moves = program_length * 6 - 5
 print(total_moves)
-
-print(set(program))
-
